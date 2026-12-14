@@ -20,8 +20,11 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PAGE_URL = (n) => `https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-${n}-eng.html`;
-/** DFO pages for areas around the Island. Offshore areas (121-127) appear on their inshore area's page. */
-const PAGES = Array.from({ length: 18 }, (_, i) => 12 + i);
+/**
+ * DFO pages for the areas around the Island. Some pages cover more than one area: the area 21 page
+ * also covers 22 (there is no a-s-22 page), and offshore areas (1xx) appear on an inshore area's page.
+ */
+const PAGES = [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29];
 const REQUEST_GAP_MS = 2000;
 const USER_AGENT = 'InSeason/0.1 (shellfish closure summary; https://github.com/kevinlbelanger-code/inseason-data)';
 
@@ -77,8 +80,18 @@ function parseSanitaryCell(cellHtml) {
   });
 }
 
+/** "BC tidal areas 23 and 123 - Port Alberni and Bamfield: ..." -> ['23', '123'] */
+function pageAreas(html) {
+  const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
+  const title = h1 ? stripTags(h1[1]) : '';
+  const m = title.match(/^BC tidal areas? ([\d,and ]+?)\s*-.*Bivalve shellfish contamination information$/i);
+  if (!m) throw new Error(`unexpected page title "${title}"`);
+  return m[1].match(/\d+/g);
+}
+
 /** Parses one page. Throws with a clear message when the layout isn't what we expect. */
 function parsePage(html) {
+  const covered = pageAreas(html);
   const heading = html.search(/<h2[^>]*>\s*Bivalve shellfish contamination status\s*<\/h2>/i);
   if (heading === -1) throw new Error('status heading not found');
   const tableStart = html.indexOf('<table', heading);
@@ -98,7 +111,9 @@ function parsePage(html) {
     if (cells.length === 0) continue; // header row
     if (cells.length !== 3) throw new Error(`row with ${cells.length} cells`);
     const id = stripTags(cells[0]);
-    if (!/^\d{1,3}-\d+$/.test(id)) throw new Error(`unexpected subarea "${id}"`);
+    // "17-6", or a bare "21" for areas DFO doesn't divide into subareas.
+    if (!/^\d{1,3}(-\d+)?$/.test(id)) throw new Error(`unexpected subarea "${id}"`);
+    if (!covered.includes(id.split('-')[0])) throw new Error(`row ${id} isn't in the areas the page title names (${covered.join(', ')})`);
     const biotoxin = parseBiotoxinCell(cells[1], id);
     if (!biotoxin) throw new Error(`couldn't read biotoxin status for ${id}: "${stripTags(cells[1]).slice(0, 80)}"`);
     subareas.push({ id, biotoxin, sanitary: parseSanitaryCell(cells[2]) });
