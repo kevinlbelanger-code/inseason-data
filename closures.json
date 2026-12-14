@@ -1,0 +1,5640 @@
+{
+  "generatedAt": "2026-12-14T16:23:28.639Z",
+  "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
+  "areas": {
+    "12": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-12-eng.html",
+      "lastUpdated": "2026-12-10",
+      "subareas": [
+        {
+          "id": "12-1",
+          "biotoxin": [
+            {
+              "id": "12-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-2",
+          "biotoxin": [
+            {
+              "id": "12-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.jj",
+              "name": "Port Harvey"
+            },
+            {
+              "id": "12.28",
+              "name": "Port Harvey, East Cracroft Island"
+            }
+          ]
+        },
+        {
+          "id": "12-3",
+          "biotoxin": [
+            {
+              "id": "12-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.33",
+              "name": "West side of Forward Bay, West Cracroft Island"
+            }
+          ]
+        },
+        {
+          "id": "12-4",
+          "biotoxin": [
+            {
+              "id": "12-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-5",
+          "biotoxin": [
+            {
+              "id": "12-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.14",
+              "name": "Double Bay, Hanson Island"
+            }
+          ]
+        },
+        {
+          "id": "12-6",
+          "biotoxin": [
+            {
+              "id": "12-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-7",
+          "biotoxin": [
+            {
+              "id": "12-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-8",
+          "biotoxin": [
+            {
+              "id": "12-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-9",
+          "biotoxin": [
+            {
+              "id": "12-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-10",
+          "biotoxin": [
+            {
+              "id": "12-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-11",
+          "biotoxin": [
+            {
+              "id": "12-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.17",
+              "name": "Clam Cove, Nigei Island"
+            }
+          ]
+        },
+        {
+          "id": "12-12",
+          "biotoxin": [
+            {
+              "id": "12-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-13",
+          "biotoxin": [
+            {
+              "id": "12-13.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "12-13.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-14",
+          "biotoxin": [
+            {
+              "id": "12-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-15",
+          "biotoxin": [
+            {
+              "id": "12-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.22",
+              "name": "Shushartie Bay"
+            }
+          ]
+        },
+        {
+          "id": "12-16",
+          "biotoxin": [
+            {
+              "id": "12-16.A",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles"
+              ]
+            },
+            {
+              "id": "12-16.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.27",
+              "name": "Keogh River"
+            },
+            {
+              "id": "12.25",
+              "name": "Duval Island"
+            },
+            {
+              "id": "12.1",
+              "name": "Hardy Bay"
+            },
+            {
+              "id": "12.3",
+              "name": "Beaver Harbour"
+            },
+            {
+              "id": "12.32",
+              "name": "Port Hardy Airport"
+            }
+          ]
+        },
+        {
+          "id": "12-17",
+          "biotoxin": [
+            {
+              "id": "12-17",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-18",
+          "biotoxin": [
+            {
+              "id": "12-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.16",
+              "name": "North Side, Cormorant Island"
+            }
+          ]
+        },
+        {
+          "id": "12-19",
+          "biotoxin": [
+            {
+              "id": "12-19",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.15",
+              "name": "Alert Bay, Cormorant Island"
+            }
+          ]
+        },
+        {
+          "id": "12-20",
+          "biotoxin": [
+            {
+              "id": "12-20",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-21",
+          "biotoxin": [
+            {
+              "id": "12-21",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-22",
+          "biotoxin": [
+            {
+              "id": "12-22",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-23",
+          "biotoxin": [
+            {
+              "id": "12-23",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-24",
+          "biotoxin": [
+            {
+              "id": "12-24",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-25",
+          "biotoxin": [
+            {
+              "id": "12-25",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-26",
+          "biotoxin": [
+            {
+              "id": "12-26",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.26",
+              "name": "Lagoon Cove"
+            },
+            {
+              "id": "12.35",
+              "name": "A portion of Clio Channel"
+            }
+          ]
+        },
+        {
+          "id": "12-27",
+          "biotoxin": [
+            {
+              "id": "12-27",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-28",
+          "biotoxin": [
+            {
+              "id": "12-28",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-29",
+          "biotoxin": [
+            {
+              "id": "12-29",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-30",
+          "biotoxin": [
+            {
+              "id": "12-30",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-31",
+          "biotoxin": [
+            {
+              "id": "12-31",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-32",
+          "biotoxin": [
+            {
+              "id": "12-32",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-33",
+          "biotoxin": [
+            {
+              "id": "12-33",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-34",
+          "biotoxin": [
+            {
+              "id": "12-34",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-35",
+          "biotoxin": [
+            {
+              "id": "12-35",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-36",
+          "biotoxin": [
+            {
+              "id": "12-36",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-37",
+          "biotoxin": [
+            {
+              "id": "12-37",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-38",
+          "biotoxin": [
+            {
+              "id": "12-38",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-39",
+          "biotoxin": [
+            {
+              "id": "12-39.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "12-39.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.2",
+              "name": "Echo Bay, Gilford Island"
+            },
+            {
+              "id": "12.8",
+              "name": "Shoal Harbour, Gilford Island"
+            }
+          ]
+        },
+        {
+          "id": "12-40",
+          "biotoxin": [
+            {
+              "id": "12-40",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-41",
+          "biotoxin": [
+            {
+              "id": "12-41",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.21",
+              "name": "Dixon Island"
+            },
+            {
+              "id": "12.10",
+              "name": "Little Nimmo Bay"
+            },
+            {
+              "id": "12.30",
+              "name": "Dickson Island"
+            },
+            {
+              "id": "12.5",
+              "name": "Hopetown Passage, Watson Island"
+            }
+          ]
+        },
+        {
+          "id": "12-42",
+          "biotoxin": [
+            {
+              "id": "12-42",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "12.7",
+              "name": "Bay West of Everard Islets, Drury Inlet"
+            },
+            {
+              "id": "12.12",
+              "name": "Sutherland Bay, Drury Inlet"
+            },
+            {
+              "id": "12.6",
+              "name": "Macgowan Bay, Drury Inlet"
+            }
+          ]
+        },
+        {
+          "id": "12-43",
+          "biotoxin": [
+            {
+              "id": "12-43",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-44",
+          "biotoxin": [
+            {
+              "id": "12-44",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-45",
+          "biotoxin": [
+            {
+              "id": "12-45",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-46",
+          "biotoxin": [
+            {
+              "id": "12-46",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-47",
+          "biotoxin": [
+            {
+              "id": "12-47",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "12-48",
+          "biotoxin": [
+            {
+              "id": "12-48",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "13": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-13-eng.html",
+      "lastUpdated": "2026-10-26",
+      "subareas": [
+        {
+          "id": "13-1",
+          "biotoxin": [
+            {
+              "id": "13-1",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-2",
+          "biotoxin": [
+            {
+              "id": "13-2",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.3",
+              "name": "A portion of Discovery Passage to Kuhushan Point"
+            },
+            {
+              "id": "13.24",
+              "name": "A portion of Discovery Passage"
+            }
+          ]
+        },
+        {
+          "id": "13-3",
+          "biotoxin": [
+            {
+              "id": "13-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.24",
+              "name": "A portion of Discovery Passage"
+            }
+          ]
+        },
+        {
+          "id": "13-4",
+          "biotoxin": [
+            {
+              "id": "13-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.24",
+              "name": "A portion of Discovery Passage"
+            }
+          ]
+        },
+        {
+          "id": "13-5",
+          "biotoxin": [
+            {
+              "id": "13-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.24",
+              "name": "A portion of Discovery Passage"
+            }
+          ]
+        },
+        {
+          "id": "13-6",
+          "biotoxin": [
+            {
+              "id": "13-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-7",
+          "biotoxin": [
+            {
+              "id": "13-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-8",
+          "biotoxin": [
+            {
+              "id": "13-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-9",
+          "biotoxin": [
+            {
+              "id": "13-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-10",
+          "biotoxin": [
+            {
+              "id": "13-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-11",
+          "biotoxin": [
+            {
+              "id": "13-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.19",
+              "name": "Granite Bay"
+            }
+          ]
+        },
+        {
+          "id": "13-12",
+          "biotoxin": [
+            {
+              "id": "13-12",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-13",
+          "biotoxin": [
+            {
+              "id": "13-13",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.2",
+              "name": "Heriot Bay, Quadra Island"
+            }
+          ]
+        },
+        {
+          "id": "13-14",
+          "biotoxin": [
+            {
+              "id": "13-14",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-15",
+          "biotoxin": [
+            {
+              "id": "13-15",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Geoduck",
+                "Clam - Horse",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - other",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.10",
+              "name": "Whaletown Bay, Cortez Island"
+            },
+            {
+              "id": "13.27",
+              "name": "Southwest Gorge Harbour, Cortes Island"
+            },
+            {
+              "id": "13.28",
+              "name": "Whaletown Bay, Cortes Island"
+            },
+            {
+              "id": "13.20",
+              "name": "Gorge Harbour"
+            }
+          ]
+        },
+        {
+          "id": "13-16",
+          "biotoxin": [
+            {
+              "id": "13-16",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.11",
+              "name": "Coulter Bay, Cortez Island"
+            }
+          ]
+        },
+        {
+          "id": "13-17",
+          "biotoxin": [
+            {
+              "id": "13-17",
+              "closedAll": false,
+              "openSpecies": [
+                "Cockles",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-18",
+          "biotoxin": [
+            {
+              "id": "13-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.23",
+              "name": "Church House, Calm Channel"
+            }
+          ]
+        },
+        {
+          "id": "13-19",
+          "biotoxin": [
+            {
+              "id": "13-19",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-20",
+          "biotoxin": [
+            {
+              "id": "13-20",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-21",
+          "biotoxin": [
+            {
+              "id": "13-21",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-22",
+          "biotoxin": [
+            {
+              "id": "13-22",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-23",
+          "biotoxin": [
+            {
+              "id": "13-23",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.6",
+              "name": "Big Bay, Stuart Island"
+            }
+          ]
+        },
+        {
+          "id": "13-24",
+          "biotoxin": [
+            {
+              "id": "13-24",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.12",
+              "name": "Phillips Arm"
+            }
+          ]
+        },
+        {
+          "id": "13-25",
+          "biotoxin": [
+            {
+              "id": "13-25",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-26",
+          "biotoxin": [
+            {
+              "id": "13-26",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-27",
+          "biotoxin": [
+            {
+              "id": "13-27",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-28",
+          "biotoxin": [
+            {
+              "id": "13-28",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-29",
+          "biotoxin": [
+            {
+              "id": "13-29",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-30",
+          "biotoxin": [
+            {
+              "id": "13-30",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-31",
+          "biotoxin": [
+            {
+              "id": "13-31",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-32",
+          "biotoxin": [
+            {
+              "id": "13-32",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-33",
+          "biotoxin": [
+            {
+              "id": "13-33",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.7",
+              "name": "Kelsey Bay and Salmon Bay"
+            }
+          ]
+        },
+        {
+          "id": "13-34",
+          "biotoxin": [
+            {
+              "id": "13-34",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.7",
+              "name": "Kelsey Bay and Salmon Bay"
+            }
+          ]
+        },
+        {
+          "id": "13-35",
+          "biotoxin": [
+            {
+              "id": "13-35",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-36",
+          "biotoxin": [
+            {
+              "id": "13-36",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.15",
+              "name": "Bessborough Bay"
+            }
+          ]
+        },
+        {
+          "id": "13-37",
+          "biotoxin": [
+            {
+              "id": "13-37",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.16",
+              "name": "Jackson Bay, Topaze Harbour"
+            },
+            {
+              "id": "13.17",
+              "name": "Topaze Harbour Head"
+            }
+          ]
+        },
+        {
+          "id": "13-38",
+          "biotoxin": [
+            {
+              "id": "13-38",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.9",
+              "name": "Forward Harbour"
+            }
+          ]
+        },
+        {
+          "id": "13-39",
+          "biotoxin": [
+            {
+              "id": "13-39",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-40",
+          "biotoxin": [
+            {
+              "id": "13-40",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-41",
+          "biotoxin": [
+            {
+              "id": "13-41",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "13-42",
+          "biotoxin": [
+            {
+              "id": "13-42",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.14",
+              "name": "Gray Creek, Loughborough Inlet"
+            },
+            {
+              "id": "13.8",
+              "name": "Grassy Creek, Loughborough Inlet"
+            }
+          ]
+        },
+        {
+          "id": "13-43",
+          "biotoxin": [
+            {
+              "id": "13-43",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "14": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-14-eng.html",
+      "lastUpdated": "2026-12-10",
+      "subareas": [
+        {
+          "id": "14-1",
+          "biotoxin": [
+            {
+              "id": "14-1",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.10",
+              "name": "Parksville Bay, Englishman River to French Creek"
+            },
+            {
+              "id": "14.9",
+              "name": "Wall Beach"
+            },
+            {
+              "id": "14.29",
+              "name": "Northwest Bay"
+            }
+          ]
+        },
+        {
+          "id": "14-2",
+          "biotoxin": [
+            {
+              "id": "14-2",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "14-3",
+          "biotoxin": [
+            {
+              "id": "14-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Mussels - all species combined"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.13",
+              "name": "Boat Cove, Lasqueti Island"
+            },
+            {
+              "id": "14.17",
+              "name": "False Bay, Lasqueti Island"
+            }
+          ]
+        },
+        {
+          "id": "14-4",
+          "biotoxin": [
+            {
+              "id": "14-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": null,
+              "name": "Qualicum Beach, Subarea 14-4"
+            },
+            {
+              "id": "14.31",
+              "name": "Qualicum Beach"
+            },
+            {
+              "id": "14.16",
+              "name": "Mouth of Little Qualicum River"
+            }
+          ]
+        },
+        {
+          "id": "14-5",
+          "biotoxin": [
+            {
+              "id": "14-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - other",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.30",
+              "name": "Qualicum River Estuary"
+            }
+          ]
+        },
+        {
+          "id": "14-6",
+          "biotoxin": [
+            {
+              "id": "14-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "14-7",
+          "biotoxin": [
+            {
+              "id": "14-7",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "14-8",
+          "biotoxin": [
+            {
+              "id": "14-8",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Clam - Varnish",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - other",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.22C",
+              "name": "Baynes Sound Management Plan Closure Between May 1 to Dec 31 - this area is closed when rainfall in the area has exceeded 40 mm over a 24 hr period"
+            },
+            {
+              "id": "14.36",
+              "name": "Mud Bay, Baynes Sound"
+            },
+            {
+              "id": "14.35",
+              "name": "Mud Bay, Waterloo Creek"
+            },
+            {
+              "id": "14.32",
+              "name": "A portion of Fanny Bay, Baynes Sound"
+            },
+            {
+              "id": null,
+              "name": "Deep Bay, BC-014-BS-A-007"
+            },
+            {
+              "id": "14.22A",
+              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 30 mm over a 24 hour period"
+            },
+            {
+              "id": "14.22B",
+              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 35 mm over a 24 hr period"
+            },
+            {
+              "id": "14.2",
+              "name": "Deep Bay, Baynes Sound"
+            },
+            {
+              "id": "14.12",
+              "name": "Mud Bay, Baynes Sound"
+            },
+            {
+              "id": "14.33",
+              "name": "A portion of Fanny Bay, Baynes Sound"
+            }
+          ]
+        },
+        {
+          "id": "14-9",
+          "biotoxin": [
+            {
+              "id": "14-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.1",
+              "name": "Comox Harbour"
+            }
+          ]
+        },
+        {
+          "id": "14-10",
+          "biotoxin": [
+            {
+              "id": "14-10",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "14-11",
+          "biotoxin": [
+            {
+              "id": "14-11",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.22A",
+              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 30 mm over a 24 hour period"
+            },
+            {
+              "id": "14.1",
+              "name": "Comox Harbour"
+            },
+            {
+              "id": null,
+              "name": "Northern Baynes Sound, Subareas 14-11, 14-14 and 14-15"
+            },
+            {
+              "id": "14.28",
+              "name": "Union Bay, Northwest of Union Point"
+            }
+          ]
+        },
+        {
+          "id": "14-12",
+          "biotoxin": [
+            {
+              "id": "14-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.1",
+              "name": "Comox Harbour"
+            },
+            {
+              "id": "14.27",
+              "name": "Comox"
+            }
+          ]
+        },
+        {
+          "id": "14-13",
+          "biotoxin": [
+            {
+              "id": "14-13",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "13.3",
+              "name": "A portion of Discovery Passage to Kuhushan Point"
+            },
+            {
+              "id": "14.27",
+              "name": "Comox"
+            },
+            {
+              "id": null,
+              "name": "Emergency Sanitary Closure, Subarea 14-13"
+            },
+            {
+              "id": "14.8",
+              "name": "Elma Bay"
+            },
+            {
+              "id": "14.21",
+              "name": "Kitty Coleman Beach to Little River"
+            }
+          ]
+        },
+        {
+          "id": "14-14",
+          "biotoxin": [
+            {
+              "id": "14-14",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.1",
+              "name": "Comox Harbour"
+            },
+            {
+              "id": null,
+              "name": "Northern Baynes Sound, Subareas 14-11, 14-14 and 14-15"
+            }
+          ]
+        },
+        {
+          "id": "14-15",
+          "biotoxin": [
+            {
+              "id": "14-15",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Clam - Varnish",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - other",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "14.22A",
+              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 30 mm over a 24 hour period"
+            },
+            {
+              "id": null,
+              "name": "Northern Baynes Sound, Subareas 14-11, 14-14 and 14-15"
+            },
+            {
+              "id": "14.3",
+              "name": "Union Bay, Baynes Sound"
+            }
+          ]
+        }
+      ]
+    },
+    "15": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-15-eng.html",
+      "lastUpdated": "2026-11-20",
+      "subareas": [
+        {
+          "id": "15-1",
+          "biotoxin": [
+            {
+              "id": "15-1",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "15.9",
+              "name": "Sturt Bay and Van Anda Cove"
+            },
+            {
+              "id": "15.7",
+              "name": "McRae Cove"
+            },
+            {
+              "id": "15.1",
+              "name": "Klahanie to Myrtle Creek, Malaspina Strait"
+            },
+            {
+              "id": "15.26",
+              "name": "Malaspina Strait, Powell River"
+            },
+            {
+              "id": "15.11",
+              "name": "Frolander Bay"
+            },
+            {
+              "id": "15.5",
+              "name": "Lang Bay"
+            }
+          ]
+        },
+        {
+          "id": "15-2",
+          "biotoxin": [
+            {
+              "id": "15-2",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "15.26",
+              "name": "Malaspina Strait, Powell River"
+            },
+            {
+              "id": "15.1",
+              "name": "Klahanie to Myrtle Creek, Malaspina Strait"
+            },
+            {
+              "id": "15.28",
+              "name": "Scuttle Bay"
+            },
+            {
+              "id": "15.3",
+              "name": "Lund Wastewater Treatment Plant"
+            },
+            {
+              "id": "15.27",
+              "name": "Harwood Island"
+            }
+          ]
+        },
+        {
+          "id": "15-3",
+          "biotoxin": [
+            {
+              "id": "15-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "15.3",
+              "name": "Lund Wastewater Treatment Plant"
+            },
+            {
+              "id": "15.6",
+              "name": "Bliss Landing"
+            }
+          ]
+        },
+        {
+          "id": "15-4",
+          "biotoxin": [
+            {
+              "id": "15-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "15.30",
+              "name": "Southern entrance to Theodosia Inlet"
+            },
+            {
+              "id": "15.2",
+              "name": "Freke Anchorage, Okeover Inlet"
+            },
+            {
+              "id": "15.kk",
+              "name": "Lancelot Inlet"
+            },
+            {
+              "id": "15.31",
+              "name": "Western Trevenen Bay"
+            },
+            {
+              "id": "15.17",
+              "name": "Portion of Grace Harbour"
+            },
+            {
+              "id": "15.16",
+              "name": "Theodosia Inlet"
+            }
+          ]
+        },
+        {
+          "id": "15-5",
+          "biotoxin": [
+            {
+              "id": "15-5.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "15-5.C",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            },
+            {
+              "id": "15-5.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "15.4",
+              "name": "East Refuge Cove"
+            },
+            {
+              "id": "15.29",
+              "name": "Refuge Cove, West Redonda Islands"
+            },
+            {
+              "id": "15.13",
+              "name": "Northwest Refuge Cove"
+            },
+            {
+              "id": "15.32",
+              "name": "Squirrel Cove, Cortes Island"
+            },
+            {
+              "id": "15.22",
+              "name": "The head of Pendrell Sound, East Redonda Island"
+            }
+          ]
+        },
+        {
+          "id": "15-6",
+          "biotoxin": [
+            {
+              "id": "15-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "16": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-16-eng.html",
+      "lastUpdated": "2026-12-02",
+      "subareas": [
+        {
+          "id": "16-1",
+          "biotoxin": [
+            {
+              "id": "16-1",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.8",
+              "name": "Halfmoon Bay, Sechelt Inlet"
+            },
+            {
+              "id": "16.2",
+              "name": "Secret Cove, Sechelt Peninsula"
+            }
+          ]
+        },
+        {
+          "id": "16-2",
+          "biotoxin": [
+            {
+              "id": "16-2",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.5",
+              "name": "Churchill Bay, Francis Peninsula"
+            }
+          ]
+        },
+        {
+          "id": "16-3",
+          "biotoxin": [
+            {
+              "id": "16-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "16-4",
+          "biotoxin": [
+            {
+              "id": "16-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.1",
+              "name": "Pender Harbour"
+            }
+          ]
+        },
+        {
+          "id": "16-5",
+          "biotoxin": [
+            {
+              "id": "16-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.20",
+              "name": "McLean Bay, Sechelt Inlet"
+            },
+            {
+              "id": "16.30",
+              "name": "Poise Island"
+            },
+            {
+              "id": "16.6",
+              "name": "Porpoise Bay, Sechelt Inlet"
+            },
+            {
+              "id": "16.13",
+              "name": "Unnamed Bay E. of Four Mile Point, Sechelt Inlet"
+            }
+          ]
+        },
+        {
+          "id": "16-6",
+          "biotoxin": [
+            {
+              "id": "16-6",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.37",
+              "name": "West side of Sechelt Inlet"
+            }
+          ]
+        },
+        {
+          "id": "16-7",
+          "biotoxin": [
+            {
+              "id": "16-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "16-8",
+          "biotoxin": [
+            {
+              "id": "16-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.35",
+              "name": "A portion of Narrows Inlet"
+            },
+            {
+              "id": "16.38",
+              "name": "Eastern shore of Narrows Inlet"
+            }
+          ]
+        },
+        {
+          "id": "16-9",
+          "biotoxin": [
+            {
+              "id": "16-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.24",
+              "name": "Unnamed bay in Skookumchuck Narrows"
+            }
+          ]
+        },
+        {
+          "id": "16-10",
+          "biotoxin": [
+            {
+              "id": "16-10",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.34",
+              "name": "East side of Agamemnon Channel"
+            },
+            {
+              "id": "16.45",
+              "name": "Green Bay, Nelson Island"
+            }
+          ]
+        },
+        {
+          "id": "16-11",
+          "biotoxin": [
+            {
+              "id": "16-11",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.19",
+              "name": "Saltery Bay"
+            },
+            {
+              "id": "16.27",
+              "name": "North Nelson Island"
+            },
+            {
+              "id": "16.4",
+              "name": "Thunder Bay, Jervis Inlet"
+            }
+          ]
+        },
+        {
+          "id": "16-12",
+          "biotoxin": [
+            {
+              "id": "16-12",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.46",
+              "name": "Southwest St. Vincent Bay"
+            },
+            {
+              "id": "16.51",
+              "name": "Southeast Baker Bay, Hotham Sound"
+            },
+            {
+              "id": "16.28",
+              "name": "Lena Bay"
+            }
+          ]
+        },
+        {
+          "id": "16-13",
+          "biotoxin": [
+            {
+              "id": "16-13",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.7",
+              "name": "Vancouver Bay, Jervis Inlet"
+            }
+          ]
+        },
+        {
+          "id": "16-14",
+          "biotoxin": [
+            {
+              "id": "16-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.48",
+              "name": "Mouth of Stakawus Creek, Deserted Bay, Jervis Inlet"
+            }
+          ]
+        },
+        {
+          "id": "16-15",
+          "biotoxin": [
+            {
+              "id": "16-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.23",
+              "name": "Skwawka River, Queen's Reach"
+            }
+          ]
+        },
+        {
+          "id": "16-16",
+          "biotoxin": [
+            {
+              "id": "16-16",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.49",
+              "name": "Hidden Basin, Nelson Island"
+            },
+            {
+              "id": "16.10",
+              "name": "Blind Bay, Nelson Island"
+            }
+          ]
+        },
+        {
+          "id": "16-17",
+          "biotoxin": [
+            {
+              "id": "16-17",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.32",
+              "name": "Quarry Bay, Nelson Island"
+            }
+          ]
+        },
+        {
+          "id": "16-18",
+          "biotoxin": [
+            {
+              "id": "16-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "16-19",
+          "biotoxin": [
+            {
+              "id": "16-19",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.22",
+              "name": "Home Bay, Jedediah Island"
+            },
+            {
+              "id": "16.21",
+              "name": "Long Bay on Jedediah Island"
+            },
+            {
+              "id": "16.36",
+              "name": "A portion of Scottie Bay"
+            },
+            {
+              "id": "16.29",
+              "name": "Squitty Bay, Lasqueti Island"
+            },
+            {
+              "id": "16.9",
+              "name": "Long Bay, Lasqueti Island"
+            },
+            {
+              "id": "16.42",
+              "name": "Unnamed Bay southwest of Potter Point, Lasqueti Island"
+            }
+          ]
+        },
+        {
+          "id": "16-20",
+          "biotoxin": [
+            {
+              "id": "16-20",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "16-21",
+          "biotoxin": [
+            {
+              "id": "16-21",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "16.3",
+              "name": "Gillies Bay, Texada Island"
+            }
+          ]
+        },
+        {
+          "id": "16-22",
+          "biotoxin": [
+            {
+              "id": "16-22",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "17": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-17-eng.html",
+      "lastUpdated": "2026-12-04",
+      "subareas": [
+        {
+          "id": "17-1",
+          "biotoxin": [
+            {
+              "id": "17-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "17-2",
+          "biotoxin": [
+            {
+              "id": "17-2",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.8",
+              "name": "Montague Harbour, Galiano Island"
+            },
+            {
+              "id": "17.37",
+              "name": "McFadden Creek, Saltspring Island"
+            },
+            {
+              "id": "17.10",
+              "name": "Walker Hook, Saltspring Island"
+            },
+            {
+              "id": "17.32",
+              "name": "Conover Cove, Wallace Islands"
+            },
+            {
+              "id": "17.13",
+              "name": "Malaview Estates sewage outfall, Saltspring Island"
+            },
+            {
+              "id": "17.34",
+              "name": "Montague Harbour, Galiano Island"
+            }
+          ]
+        },
+        {
+          "id": "17-3",
+          "biotoxin": [
+            {
+              "id": "17-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "17-4",
+          "biotoxin": [
+            {
+              "id": "17-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.35",
+              "name": "Boat Harbour"
+            }
+          ]
+        },
+        {
+          "id": "17-5",
+          "biotoxin": [
+            {
+              "id": "17-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.45",
+              "name": "West of Coffin Point, Evening Cove"
+            }
+          ]
+        },
+        {
+          "id": "17-6",
+          "biotoxin": [
+            {
+              "id": "17-6.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            },
+            {
+              "id": "17-6.A",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.36",
+              "name": "Clifcoe Road, Saltair"
+            },
+            {
+              "id": "17.3",
+              "name": "Chemainus Bay to Shoal Islands"
+            },
+            {
+              "id": "17.26",
+              "name": "Southey Bay, Saltspring Island"
+            },
+            {
+              "id": "17.46",
+              "name": "Sansum Narrows, Saltspring Island"
+            },
+            {
+              "id": "17.23",
+              "name": "Unnamed Bay Northwest Side of Saltspring Island"
+            },
+            {
+              "id": "17.22",
+              "name": "Porter Creek, Stuart Channel"
+            },
+            {
+              "id": "17.12",
+              "name": "Clam Bay and Telegraph Harbour"
+            },
+            {
+              "id": "17.24",
+              "name": "Stone Cutters Bay, Saltspring Island"
+            }
+          ]
+        },
+        {
+          "id": "17-7",
+          "biotoxin": [
+            {
+              "id": "17-7",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": null,
+              "name": "Conditionally Restricted Areas within Sanitary Closure 17.1, Ladysmith Conditional Management Plan"
+            },
+            {
+              "id": "17.1",
+              "name": "Ladysmith Harbour"
+            }
+          ]
+        },
+        {
+          "id": "17-8",
+          "biotoxin": [
+            {
+              "id": "17-8",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.12",
+              "name": "Clam Bay and Telegraph Harbour"
+            }
+          ]
+        },
+        {
+          "id": "17-9",
+          "biotoxin": [
+            {
+              "id": "17-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.3",
+              "name": "Chemainus Bay to Shoal Islands"
+            },
+            {
+              "id": "17.47",
+              "name": "Bader's Beach, Saltspring Island"
+            },
+            {
+              "id": "17.19",
+              "name": "Duck Bay, Saltspring Island"
+            },
+            {
+              "id": "17.21",
+              "name": "Booth Bay, Saltspring Island"
+            },
+            {
+              "id": "17.20",
+              "name": "Vesuvius Bay, Saltspring Island"
+            }
+          ]
+        },
+        {
+          "id": "17-10",
+          "biotoxin": [
+            {
+              "id": "17-10",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.uu",
+              "name": "Silva Bay, Gabriola Island"
+            },
+            {
+              "id": "17.7",
+              "name": "Silva Bay, Gabriola Island"
+            }
+          ]
+        },
+        {
+          "id": "17-11",
+          "biotoxin": [
+            {
+              "id": "17-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "17-12",
+          "biotoxin": [
+            {
+              "id": "17-12",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.41",
+              "name": "Hammond Bay"
+            },
+            {
+              "id": "17.16",
+              "name": "Taylor Bay, Gabriola Island"
+            },
+            {
+              "id": "17.30",
+              "name": "Winchelsea Islands"
+            },
+            {
+              "id": "17.38",
+              "name": "Clark Bay"
+            }
+          ]
+        },
+        {
+          "id": "17-13",
+          "biotoxin": [
+            {
+              "id": "17-13",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.5",
+              "name": "Departure Bay"
+            },
+            {
+              "id": "17.17",
+              "name": "South Side of Descanso Bay, Gabriola Island"
+            },
+            {
+              "id": "17.25",
+              "name": "North Side of Descanso Bay, Gabriola Island"
+            }
+          ]
+        },
+        {
+          "id": "17-14",
+          "biotoxin": [
+            {
+              "id": "17-14",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.4",
+              "name": "Nanaimo Harbour"
+            }
+          ]
+        },
+        {
+          "id": "17-15",
+          "biotoxin": [
+            {
+              "id": "17-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.40",
+              "name": "Northumberland Channel, Duke Point Wastewater Treatment Plant"
+            }
+          ]
+        },
+        {
+          "id": "17-16",
+          "biotoxin": [
+            {
+              "id": "17-16",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.40",
+              "name": "Northumberland Channel, Duke Point Wastewater Treatment Plant"
+            }
+          ]
+        },
+        {
+          "id": "17-17",
+          "biotoxin": [
+            {
+              "id": "17-17",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.6",
+              "name": "Degnen Bay, Gabriola Island"
+            }
+          ]
+        },
+        {
+          "id": "17-18",
+          "biotoxin": [
+            {
+              "id": "17-18",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.30",
+              "name": "Winchelsea Islands"
+            },
+            {
+              "id": "17.41",
+              "name": "Hammond Bay"
+            },
+            {
+              "id": "17.31",
+              "name": "Ada Islands"
+            },
+            {
+              "id": "17.18",
+              "name": "Lantzville"
+            },
+            {
+              "id": "17.44",
+              "name": "Southeast of Icarus Point to west of Neck Point"
+            },
+            {
+              "id": "17.39",
+              "name": "Schooner Cove, Nanoose Wastewater Treatment Plant"
+            }
+          ]
+        },
+        {
+          "id": "17-19",
+          "biotoxin": [
+            {
+              "id": "17-19",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.27",
+              "name": "Nanoose Harbour, Knarston Creek"
+            }
+          ]
+        },
+        {
+          "id": "17-20",
+          "biotoxin": [
+            {
+              "id": "17-20",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific",
+                "Scallop - other",
+                "Scallop - Pacific",
+                "Scallop - Pink",
+                "Scallop - Spiny"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "17-21",
+          "biotoxin": [
+            {
+              "id": "17-21",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "17.41",
+              "name": "Hammond Bay"
+            }
+          ]
+        }
+      ]
+    },
+    "18": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-18-eng.html",
+      "lastUpdated": "2026-11-25",
+      "subareas": [
+        {
+          "id": "18-1",
+          "biotoxin": [
+            {
+              "id": "18-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "18-2",
+          "biotoxin": [
+            {
+              "id": "18-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.11",
+              "name": "Village Bay, Mayne Island"
+            },
+            {
+              "id": "18.22",
+              "name": "James Bay, Prevost Island"
+            },
+            {
+              "id": "18.29",
+              "name": "Dinner Bay, Mayne Island"
+            }
+          ]
+        },
+        {
+          "id": "18-3",
+          "biotoxin": [
+            {
+              "id": "18-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.20",
+              "name": "Selby Cove, Prevost Island"
+            },
+            {
+              "id": "18.16",
+              "name": "Long Harbour, Saltspring Island"
+            },
+            {
+              "id": "18.13",
+              "name": "Annette Inlet, Prevost Island"
+            },
+            {
+              "id": "18.23",
+              "name": "1.4 km From Walker Spit, Ganges Hbr. Saltspring Is"
+            },
+            {
+              "id": "18.17",
+              "name": "Madrona Bay, Saltspring Island"
+            },
+            {
+              "id": "18.24",
+              "name": "Cusheon Creek, Saltspring island"
+            },
+            {
+              "id": "18.4",
+              "name": "Ganges Harbour, Saltspring Island"
+            }
+          ]
+        },
+        {
+          "id": "18-4",
+          "biotoxin": [
+            {
+              "id": "18-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.32",
+              "name": "Stanley Point to Wallace Point, North Pender Island"
+            },
+            {
+              "id": "18.28",
+              "name": "Bedwell Harbour, North Pender Island"
+            },
+            {
+              "id": "18.7",
+              "name": "Bedwell Harbour, South Pender Island"
+            }
+          ]
+        },
+        {
+          "id": "18-5",
+          "biotoxin": [
+            {
+              "id": "18-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Clam - Varnish",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.32",
+              "name": "Stanley Point to Wallace Point, North Pender Island"
+            },
+            {
+              "id": "18.10",
+              "name": "Horton Bay, Mayne Island"
+            },
+            {
+              "id": "18.34",
+              "name": "A portion of Narvaez Bay"
+            },
+            {
+              "id": "18.21",
+              "name": "Port Browning, North Pender Island"
+            },
+            {
+              "id": "18.37",
+              "name": "Bennett Bay, Mayne Island"
+            },
+            {
+              "id": "18.31",
+              "name": "Camp Bay, South Pender Island"
+            },
+            {
+              "id": "18.26",
+              "name": "Shark Cove"
+            },
+            {
+              "id": "18.14",
+              "name": "Boot Cove, Saturna Island"
+            },
+            {
+              "id": "18.8",
+              "name": "Hope Bay, North Pender Island"
+            }
+          ]
+        },
+        {
+          "id": "18-6",
+          "biotoxin": [
+            {
+              "id": "18-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.15",
+              "name": "Northeast Saanich Peninsula"
+            },
+            {
+              "id": "18.30",
+              "name": "Princess Bay, Portland Island"
+            },
+            {
+              "id": "18.35",
+              "name": "Head of the Bay, south of Reynard Point on northwest Moresby Island"
+            }
+          ]
+        },
+        {
+          "id": "18-7",
+          "biotoxin": [
+            {
+              "id": "18-7",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.33",
+              "name": "Burgoyne Bay, Saltspring Island"
+            },
+            {
+              "id": "18.ii",
+              "name": "A Portion of Sansum Narrows, North Cowichan"
+            },
+            {
+              "id": "18.1",
+              "name": "Cowichan Bay, Genoa Bay, Boatswain Bank"
+            },
+            {
+              "id": "18.9",
+              "name": "Maple Bay"
+            }
+          ]
+        },
+        {
+          "id": "18-8",
+          "biotoxin": [
+            {
+              "id": "18-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.1",
+              "name": "Cowichan Bay, Genoa Bay, Boatswain Bank"
+            }
+          ]
+        },
+        {
+          "id": "18-9",
+          "biotoxin": [
+            {
+              "id": "18-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.32",
+              "name": "Stanley Point to Wallace Point, North Pender Island"
+            }
+          ]
+        },
+        {
+          "id": "18-10",
+          "biotoxin": [
+            {
+              "id": "18-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.3",
+              "name": "Fulford Harbour, Saltspring Island"
+            },
+            {
+              "id": "18.18",
+              "name": "Unnamed bays E of Fulford Harbour, Saltspring Is."
+            }
+          ]
+        },
+        {
+          "id": "18-11",
+          "biotoxin": [
+            {
+              "id": "18-11",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Cockles",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "18.36",
+              "name": "East side of Tumbo Island"
+            }
+          ]
+        }
+      ]
+    },
+    "19": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-19-eng.html",
+      "lastUpdated": "2026-12-02",
+      "subareas": [
+        {
+          "id": "19-1",
+          "biotoxin": [
+            {
+              "id": "19-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.1",
+              "name": "Albert Head to Cordova Bay"
+            }
+          ]
+        },
+        {
+          "id": "19-2",
+          "biotoxin": [
+            {
+              "id": "19-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.1",
+              "name": "Albert Head to Cordova Bay"
+            }
+          ]
+        },
+        {
+          "id": "19-3",
+          "biotoxin": [
+            {
+              "id": "19-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.1",
+              "name": "Albert Head to Cordova Bay"
+            },
+            {
+              "id": "19.8",
+              "name": "Quarantine Cove"
+            }
+          ]
+        },
+        {
+          "id": "19-4",
+          "biotoxin": [
+            {
+              "id": "19-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.1",
+              "name": "Albert Head to Cordova Bay"
+            }
+          ]
+        },
+        {
+          "id": "19-5",
+          "biotoxin": [
+            {
+              "id": "19-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.2",
+              "name": "Saanich Peninsula, Curteis Point, Cordova Bay"
+            },
+            {
+              "id": "19.9",
+              "name": "Cordova Spit to James Island to View Beach"
+            },
+            {
+              "id": "19.12",
+              "name": "Bazan Bay"
+            },
+            {
+              "id": "19.14",
+              "name": "Saanichton Bay"
+            }
+          ]
+        },
+        {
+          "id": "19-6",
+          "biotoxin": [
+            {
+              "id": "19-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "19-7",
+          "biotoxin": [
+            {
+              "id": "19-7",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.10",
+              "name": "Deep Cove to Patricia Bay"
+            },
+            {
+              "id": "19.3",
+              "name": "West Saanich Inlet"
+            }
+          ]
+        },
+        {
+          "id": "19-8",
+          "biotoxin": [
+            {
+              "id": "19-8",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.3",
+              "name": "West Saanich Inlet"
+            },
+            {
+              "id": "19.10",
+              "name": "Deep Cove to Patricia Bay"
+            },
+            {
+              "id": "19.4",
+              "name": "Thomson Cove, Saanich Inlet"
+            },
+            {
+              "id": "19.ii",
+              "name": "Mill Bay Area"
+            },
+            {
+              "id": "19.13",
+              "name": "North Yarrow Point"
+            },
+            {
+              "id": "19.5",
+              "name": "Brentwood Bay, Saanich Inlet"
+            },
+            {
+              "id": "19.6",
+              "name": "Coles Bay, Saanich Inlet"
+            }
+          ]
+        },
+        {
+          "id": "19-9",
+          "biotoxin": [
+            {
+              "id": "19-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.5",
+              "name": "Brentwood Bay, Saanich Inlet"
+            }
+          ]
+        },
+        {
+          "id": "19-10",
+          "biotoxin": [
+            {
+              "id": "19-10",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "19-11",
+          "biotoxin": [
+            {
+              "id": "19-11",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.11",
+              "name": "Squally Reach, Saanich Inlet"
+            }
+          ]
+        },
+        {
+          "id": "19-12",
+          "biotoxin": [
+            {
+              "id": "19-12",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "19.7",
+              "name": "Finlayson Arm, Saanich Inlet"
+            }
+          ]
+        }
+      ]
+    },
+    "20": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-20-eng.html",
+      "lastUpdated": "2026-12-07",
+      "subareas": [
+        {
+          "id": "20-1",
+          "biotoxin": [
+            {
+              "id": "20-1",
+              "closedAll": false,
+              "openSpecies": [
+                "Mussels - all species combined"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "20-2",
+          "biotoxin": [
+            {
+              "id": "20-2",
+              "closedAll": false,
+              "openSpecies": [
+                "Mussels - all species combined"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "20.4",
+              "name": "Port Renfrew"
+            }
+          ]
+        },
+        {
+          "id": "20-3",
+          "biotoxin": [
+            {
+              "id": "20-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Mussels - all species combined"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "20-4",
+          "biotoxin": [
+            {
+              "id": "20-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "20-5",
+          "biotoxin": [
+            {
+              "id": "20-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "20.7",
+              "name": "Eastern Head of Becher Bay"
+            },
+            {
+              "id": "20.6",
+              "name": "Cheanuh Marina, Becher Bay"
+            },
+            {
+              "id": "20.9",
+              "name": "Sooke Bay"
+            },
+            {
+              "id": "20.2",
+              "name": "Pedder Bay"
+            },
+            {
+              "id": "20.8",
+              "name": "Becher Bay"
+            },
+            {
+              "id": "20.5",
+              "name": "Becher Bay Marina, Becher Bay"
+            }
+          ]
+        },
+        {
+          "id": "20-6",
+          "biotoxin": [
+            {
+              "id": "20-6",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "20.1",
+              "name": "Sooke Harbour and Sooke Basin"
+            }
+          ]
+        },
+        {
+          "id": "20-7",
+          "biotoxin": [
+            {
+              "id": "20-7",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "20.1",
+              "name": "Sooke Harbour and Sooke Basin"
+            }
+          ]
+        }
+      ]
+    },
+    "23": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-23-eng.html",
+      "lastUpdated": "2026-11-02",
+      "subareas": [
+        {
+          "id": "23-1",
+          "biotoxin": [
+            {
+              "id": "23-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.26",
+              "name": "Somass River Estuary"
+            }
+          ]
+        },
+        {
+          "id": "23-2",
+          "biotoxin": [
+            {
+              "id": "23-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.5",
+              "name": "River Point, Alberni Inlet"
+            }
+          ]
+        },
+        {
+          "id": "23-3",
+          "biotoxin": [
+            {
+              "id": "23-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Clam - Varnish",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.31",
+              "name": "Head of Uchucklesit Inlet"
+            },
+            {
+              "id": "23.32",
+              "name": "Eastern shore of Uchucklesit Inlet"
+            }
+          ]
+        },
+        {
+          "id": "23-4",
+          "biotoxin": [
+            {
+              "id": "23-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.16",
+              "name": "Poett Nook"
+            },
+            {
+              "id": "23.17",
+              "name": "Santa Maria Island"
+            }
+          ]
+        },
+        {
+          "id": "23-5",
+          "biotoxin": [
+            {
+              "id": "23-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "23-6",
+          "biotoxin": [
+            {
+              "id": "23-6.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "23-6.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.13",
+              "name": "Area between Fatty Basin and Useless Inlet"
+            },
+            {
+              "id": "23.18",
+              "name": "Effingham Inlet"
+            },
+            {
+              "id": "23.10",
+              "name": "Julia Passage"
+            }
+          ]
+        },
+        {
+          "id": "23-7",
+          "biotoxin": [
+            {
+              "id": "23-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.1",
+              "name": "Bamfield Inlet and Grappler Inlet"
+            }
+          ]
+        },
+        {
+          "id": "23-8",
+          "biotoxin": [
+            {
+              "id": "23-8.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "23-8.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.9",
+              "name": "Crawford Creek, Sechart Channel"
+            }
+          ]
+        },
+        {
+          "id": "23-9",
+          "biotoxin": [
+            {
+              "id": "23-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.3",
+              "name": "Cigarette Cove, Entrance Inlet"
+            }
+          ]
+        },
+        {
+          "id": "23-10",
+          "biotoxin": [
+            {
+              "id": "23-10",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.20",
+              "name": "Toquart Bay - Coulson forest Products Dock and Toquart Bay Campsite Dock"
+            }
+          ]
+        },
+        {
+          "id": "23-11",
+          "biotoxin": [
+            {
+              "id": "23-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "23.2",
+              "name": "Ucluelet Inlet"
+            }
+          ]
+        }
+      ]
+    },
+    "24": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-24-eng.html",
+      "lastUpdated": "2026-12-11",
+      "subareas": [
+        {
+          "id": "24-1",
+          "biotoxin": [
+            {
+              "id": "24-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-2",
+          "biotoxin": [
+            {
+              "id": "24-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "24.11",
+              "name": "Sydney Inlet"
+            },
+            {
+              "id": "24.7",
+              "name": "Hot Springs Cove Dock"
+            }
+          ]
+        },
+        {
+          "id": "24-3",
+          "biotoxin": [
+            {
+              "id": "24-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-4",
+          "biotoxin": [
+            {
+              "id": "24-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter",
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "24.10",
+              "name": "Matilda Inlet"
+            },
+            {
+              "id": "24.14",
+              "name": "Millar Channel"
+            }
+          ]
+        },
+        {
+          "id": "24-5",
+          "biotoxin": [
+            {
+              "id": "24-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-6",
+          "biotoxin": [
+            {
+              "id": "24-6.B",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "24-6.A",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-7",
+          "biotoxin": [
+            {
+              "id": "24-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-8",
+          "biotoxin": [
+            {
+              "id": "24-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "24.1",
+              "name": "Van Nevel Channel and Duffin Passage"
+            }
+          ]
+        },
+        {
+          "id": "24-9",
+          "biotoxin": [
+            {
+              "id": "24-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "24.1",
+              "name": "Van Nevel Channel and Duffin Passage"
+            }
+          ]
+        },
+        {
+          "id": "24-10",
+          "biotoxin": [
+            {
+              "id": "24-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "24.4",
+              "name": "Portion of Warn Bay"
+            }
+          ]
+        },
+        {
+          "id": "24-11",
+          "biotoxin": [
+            {
+              "id": "24-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-12",
+          "biotoxin": [
+            {
+              "id": "24-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-13",
+          "biotoxin": [
+            {
+              "id": "24-13",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "24-14",
+          "biotoxin": [
+            {
+              "id": "24-14",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "25": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-25-eng.html",
+      "lastUpdated": "2026-11-30",
+      "subareas": [
+        {
+          "id": "25-1",
+          "biotoxin": [
+            {
+              "id": "25-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-2",
+          "biotoxin": [
+            {
+              "id": "25-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-3",
+          "biotoxin": [
+            {
+              "id": "25-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-4",
+          "biotoxin": [
+            {
+              "id": "25-4",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.7",
+              "name": "Three Bay Cove, Vancouver Island"
+            },
+            {
+              "id": "25.19",
+              "name": "Unnamed Islets South of the Entrance of Allman Lagoon"
+            },
+            {
+              "id": "25.20",
+              "name": "Valdes Bay, Vancouver Island"
+            },
+            {
+              "id": "25.22",
+              "name": "Galiano Bay, Vancouver Island"
+            }
+          ]
+        },
+        {
+          "id": "25-5",
+          "biotoxin": [
+            {
+              "id": "25-5",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.42",
+              "name": "Unnamed Bay, west side of Head Bay"
+            },
+            {
+              "id": "25.32",
+              "name": "Head Bay, Tlupana Inlet"
+            },
+            {
+              "id": "25.33",
+              "name": "Moutcha Bay, Tlupana Inlet"
+            },
+            {
+              "id": "25.34",
+              "name": "Mouth of Conuma River, Moutcha Bay, Tlupana Inlet"
+            }
+          ]
+        },
+        {
+          "id": "25-6",
+          "biotoxin": [
+            {
+              "id": "25-6",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.3",
+              "name": "Kendrick Inlet, Nootka Island"
+            },
+            {
+              "id": "25.1",
+              "name": "Friendly Cove, Nootka Island"
+            },
+            {
+              "id": "25.30",
+              "name": "Northwest Side of Bligh Island"
+            },
+            {
+              "id": "25.28",
+              "name": "Plumper Harbour, Nootka Island"
+            }
+          ]
+        },
+        {
+          "id": "25-7",
+          "biotoxin": [
+            {
+              "id": "25-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-8",
+          "biotoxin": [
+            {
+              "id": "25-8",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.21",
+              "name": "Jewitt Cove, Strange Island"
+            }
+          ]
+        },
+        {
+          "id": "25-9",
+          "biotoxin": [
+            {
+              "id": "25-9",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.15",
+              "name": "Ceepeecee, Esperanza Inlet"
+            },
+            {
+              "id": "25.16",
+              "name": "Mouth of Cover Creek, Esperanza Inlet"
+            }
+          ]
+        },
+        {
+          "id": "25-10",
+          "biotoxin": [
+            {
+              "id": "25-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-11",
+          "biotoxin": [
+            {
+              "id": "25-11",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.35",
+              "name": "Newton Cove, Espinosa Inlet"
+            },
+            {
+              "id": "25.45",
+              "name": "Espinosa Inlet, Esperanza Inlet"
+            }
+          ]
+        },
+        {
+          "id": "25-12",
+          "biotoxin": [
+            {
+              "id": "25-12",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.44",
+              "name": "Head of Port Eliza"
+            },
+            {
+              "id": "25.12",
+              "name": "Queen Cove, Vancouver Island"
+            }
+          ]
+        },
+        {
+          "id": "25-13",
+          "biotoxin": [
+            {
+              "id": "25-13",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-14",
+          "biotoxin": [
+            {
+              "id": "25-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-15",
+          "biotoxin": [
+            {
+              "id": "25-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "25-16",
+          "biotoxin": [
+            {
+              "id": "25-16",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "25.43",
+              "name": "Head of Tahsis Inlet"
+            }
+          ]
+        }
+      ]
+    },
+    "26": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-26-eng.html",
+      "lastUpdated": "2026-11-12",
+      "subareas": [
+        {
+          "id": "26-1",
+          "biotoxin": [
+            {
+              "id": "26-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "26-2",
+          "biotoxin": [
+            {
+              "id": "26-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.25",
+              "name": "Union Island, Kyuquot Sound"
+            }
+          ]
+        },
+        {
+          "id": "26-3",
+          "biotoxin": [
+            {
+              "id": "26-3",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.10",
+              "name": "Cachalot Inlet, Kyuquot Sound"
+            }
+          ]
+        },
+        {
+          "id": "26-4",
+          "biotoxin": [
+            {
+              "id": "26-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.1",
+              "name": "Yaku Bay, Tahsish Inlet, Kyuquot Sound"
+            }
+          ]
+        },
+        {
+          "id": "26-5",
+          "biotoxin": [
+            {
+              "id": "26-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.9",
+              "name": "Chamiss Bay, Kashutl Inlet"
+            },
+            {
+              "id": "26.18",
+              "name": "Chamiss Creek"
+            }
+          ]
+        },
+        {
+          "id": "26-6",
+          "biotoxin": [
+            {
+              "id": "26-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.4",
+              "name": "Walters cove, Kyuquot Sound"
+            }
+          ]
+        },
+        {
+          "id": "26-7",
+          "biotoxin": [
+            {
+              "id": "26-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "26-8",
+          "biotoxin": [
+            {
+              "id": "26-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.5",
+              "name": "Head of Malksope Inlet"
+            }
+          ]
+        },
+        {
+          "id": "26-9",
+          "biotoxin": [
+            {
+              "id": "26-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "26.20",
+              "name": "Ououkinsh Inlet"
+            }
+          ]
+        },
+        {
+          "id": "26-10",
+          "biotoxin": [
+            {
+              "id": "26-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "26-11",
+          "biotoxin": [
+            {
+              "id": "26-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "27": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-27-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "27-1",
+          "biotoxin": [
+            {
+              "id": "27-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "27-2",
+          "biotoxin": [
+            {
+              "id": "27-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "27-3",
+          "biotoxin": [
+            {
+              "id": "27-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "27.14",
+              "name": "Head of Ahwhichaolto Inlet"
+            },
+            {
+              "id": "27.4",
+              "name": "Winter Harbour"
+            }
+          ]
+        },
+        {
+          "id": "27-4",
+          "biotoxin": [
+            {
+              "id": "27-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "27-5",
+          "biotoxin": [
+            {
+              "id": "27-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "27-6",
+          "biotoxin": [
+            {
+              "id": "27-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "27-7",
+          "biotoxin": [
+            {
+              "id": "27-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "27.3",
+              "name": "Koprino Harbour, Quatsino Sound"
+            },
+            {
+              "id": "27.2",
+              "name": "Mahatta River, Quatsino Sound"
+            },
+            {
+              "id": "27.1",
+              "name": "Cleagh Creek, Quatsino Sound"
+            },
+            {
+              "id": "27.11",
+              "name": "Koprino Harbour, Quatsino Sound"
+            },
+            {
+              "id": "27.13",
+              "name": "Bish Creek, Quatsino Sound"
+            }
+          ]
+        },
+        {
+          "id": "27-8",
+          "biotoxin": [
+            {
+              "id": "27-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "27-9",
+          "biotoxin": [
+            {
+              "id": "27-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "27.6",
+              "name": "Hectate Cove, Quatsino Sound"
+            }
+          ]
+        },
+        {
+          "id": "27-10",
+          "biotoxin": [
+            {
+              "id": "27-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "27.12",
+              "name": "Holberg Inlet, Apple Bay and Coal Harbour"
+            }
+          ]
+        },
+        {
+          "id": "27-11",
+          "biotoxin": [
+            {
+              "id": "27-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "27.12",
+              "name": "Holberg Inlet, Apple Bay and Coal Harbour"
+            },
+            {
+              "id": "27.9",
+              "name": "Jules Bay"
+            },
+            {
+              "id": "27.5",
+              "name": "Holberg Inlet"
+            }
+          ]
+        }
+      ]
+    },
+    "28": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-28-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "28-1",
+          "biotoxin": [
+            {
+              "id": "28-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.12",
+              "name": "Howe Sound South"
+            },
+            {
+              "id": "28.9",
+              "name": "Grafton Bay, Bowen Island"
+            },
+            {
+              "id": "28.3",
+              "name": "Gower Point to Soames Point, Gibsons Landing"
+            },
+            {
+              "id": "28.4",
+              "name": "Port Graves, Gambier Island"
+            },
+            {
+              "id": "28.5",
+              "name": "Camp Fircom, Halkett Bay, Gambier Island"
+            }
+          ]
+        },
+        {
+          "id": "28-2",
+          "biotoxin": [
+            {
+              "id": "28-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.2",
+              "name": "Horseshoe Bay"
+            },
+            {
+              "id": "28.8",
+              "name": "Mannion Bay (Deep Bay) Bowen Island"
+            }
+          ]
+        },
+        {
+          "id": "28-3",
+          "biotoxin": [
+            {
+              "id": "28-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.6",
+              "name": "McNab Creek"
+            }
+          ]
+        },
+        {
+          "id": "28-4",
+          "biotoxin": [
+            {
+              "id": "28-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.7",
+              "name": "Potlatch Creek"
+            }
+          ]
+        },
+        {
+          "id": "28-5",
+          "biotoxin": [
+            {
+              "id": "28-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.10",
+              "name": "Squamish Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-6",
+          "biotoxin": [
+            {
+              "id": "28-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-7",
+          "biotoxin": [
+            {
+              "id": "28-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-8",
+          "biotoxin": [
+            {
+              "id": "28-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-9",
+          "biotoxin": [
+            {
+              "id": "28-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-10",
+          "biotoxin": [
+            {
+              "id": "28-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-11",
+          "biotoxin": [
+            {
+              "id": "28-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-12",
+          "biotoxin": [
+            {
+              "id": "28-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.1",
+              "name": "Burrard Inlet, Indian Arm and Vancouver Harbour"
+            }
+          ]
+        },
+        {
+          "id": "28-13",
+          "biotoxin": [
+            {
+              "id": "28-13",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "28-14",
+          "biotoxin": [
+            {
+              "id": "28-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "29": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-29-eng.html",
+      "lastUpdated": "2026-11-13",
+      "subareas": [
+        {
+          "id": "29-1",
+          "biotoxin": [
+            {
+              "id": "29-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.bb",
+              "name": "Sechelt, Latsematkwu Wastewater Treatment Plant"
+            },
+            {
+              "id": "29.8",
+              "name": "Davis Bay"
+            },
+            {
+              "id": "29.1",
+              "name": "Chaster Creek to Gower Point"
+            },
+            {
+              "id": "29.4",
+              "name": "Sargeant Bay, Sechelt Peninsula"
+            },
+            {
+              "id": "29.10",
+              "name": "Trail Bay"
+            },
+            {
+              "id": "29.7",
+              "name": "Wakefield Creek"
+            }
+          ]
+        },
+        {
+          "id": "29-2",
+          "biotoxin": [
+            {
+              "id": "29-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.3",
+              "name": "Gower Point to Soames Point, Gibsons Landing"
+            },
+            {
+              "id": "29.1",
+              "name": "Chaster Creek to Gower Point"
+            }
+          ]
+        },
+        {
+          "id": "29-3",
+          "biotoxin": [
+            {
+              "id": "29-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "28.3",
+              "name": "Gower Point to Soames Point, Gibsons Landing"
+            },
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-4",
+          "biotoxin": [
+            {
+              "id": "29-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.5",
+              "name": "Whaler Bay, Galiano Island"
+            },
+            {
+              "id": "29.6",
+              "name": "Whaler Bay, Galiano Island"
+            }
+          ]
+        },
+        {
+          "id": "29-5",
+          "biotoxin": [
+            {
+              "id": "29-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "29-6",
+          "biotoxin": [
+            {
+              "id": "29-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-7",
+          "biotoxin": [
+            {
+              "id": "29-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-8",
+          "biotoxin": [
+            {
+              "id": "29-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.2",
+              "name": "Boundary Bay, Mud and Semiahmoo Bays"
+            }
+          ]
+        },
+        {
+          "id": "29-9",
+          "biotoxin": [
+            {
+              "id": "29-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-10",
+          "biotoxin": [
+            {
+              "id": "29-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-11",
+          "biotoxin": [
+            {
+              "id": "29-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "29-12",
+          "biotoxin": [
+            {
+              "id": "29-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "29-13",
+          "biotoxin": [
+            {
+              "id": "29-13",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-14",
+          "biotoxin": [
+            {
+              "id": "29-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.3",
+              "name": "Sand Heads to U.S. Boundary by Tsawwassen"
+            }
+          ]
+        },
+        {
+          "id": "29-15",
+          "biotoxin": [
+            {
+              "id": "29-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "29.9",
+              "name": "Northwest Langley"
+            }
+          ]
+        },
+        {
+          "id": "29-16",
+          "biotoxin": [
+            {
+              "id": "29-16",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "29-17",
+          "biotoxin": [
+            {
+              "id": "29-17",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "123": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-23-eng.html",
+      "lastUpdated": "2026-11-02",
+      "subareas": [
+        {
+          "id": "123-1",
+          "biotoxin": [
+            {
+              "id": "123-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-2",
+          "biotoxin": [
+            {
+              "id": "123-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-3",
+          "biotoxin": [
+            {
+              "id": "123-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-4",
+          "biotoxin": [
+            {
+              "id": "123-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-5",
+          "biotoxin": [
+            {
+              "id": "123-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-6",
+          "biotoxin": [
+            {
+              "id": "123-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-7",
+          "biotoxin": [
+            {
+              "id": "123-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-8",
+          "biotoxin": [
+            {
+              "id": "123-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "123-9",
+          "biotoxin": [
+            {
+              "id": "123-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "124": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-24-eng.html",
+      "lastUpdated": "2026-12-11",
+      "subareas": [
+        {
+          "id": "124-1",
+          "biotoxin": [
+            {
+              "id": "124-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "124-2",
+          "biotoxin": [
+            {
+              "id": "124-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "124-3",
+          "biotoxin": [
+            {
+              "id": "124-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "124-4",
+          "biotoxin": [
+            {
+              "id": "124-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "125": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-25-eng.html",
+      "lastUpdated": "2026-11-30",
+      "subareas": [
+        {
+          "id": "125-1",
+          "biotoxin": [
+            {
+              "id": "125-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "125-2",
+          "biotoxin": [
+            {
+              "id": "125-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "125-3",
+          "biotoxin": [
+            {
+              "id": "125-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "125-4",
+          "biotoxin": [
+            {
+              "id": "125-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "125-5",
+          "biotoxin": [
+            {
+              "id": "125-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "125-6",
+          "biotoxin": [
+            {
+              "id": "125-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "126": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-26-eng.html",
+      "lastUpdated": "2026-11-12",
+      "subareas": [
+        {
+          "id": "126-1",
+          "biotoxin": [
+            {
+              "id": "126-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "126-2",
+          "biotoxin": [
+            {
+              "id": "126-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "126-3",
+          "biotoxin": [
+            {
+              "id": "126-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "126-4",
+          "biotoxin": [
+            {
+              "id": "126-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "127": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-27-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "127-1",
+          "biotoxin": [
+            {
+              "id": "127-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "127-2",
+          "biotoxin": [
+            {
+              "id": "127-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "127-3",
+          "biotoxin": [
+            {
+              "id": "127-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "127-4",
+          "biotoxin": [
+            {
+              "id": "127-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    }
+  },
+  "errors": {
+    "21": "page layout not recognized: unexpected subarea \"21\"",
+    "22": "page layout not recognized: status heading not found"
+  }
+}
