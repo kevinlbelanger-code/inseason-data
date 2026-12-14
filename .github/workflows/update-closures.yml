@@ -1,0 +1,38 @@
+name: Update shellfish closures
+
+on:
+  schedule:
+    # Daily at 14:17 UTC (6:17 am PST / 7:17 am PDT). Odd minute to avoid GitHub's top-of-hour rush.
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+
+# Only what this job needs: write access to this repo's contents, nothing else.
+permissions:
+  contents: write
+
+# Never run two updates at once (they would race to push).
+concurrency:
+  group: update-closures
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Pinned to an exact commit (v7.0.1) so a changed tag can't alter what runs here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      # The runner's preinstalled Node has fetch built in; the script has no dependencies.
+      - name: Fetch and parse DFO closure pages
+        run: node scripts/fetch-closures.mjs --out closures.json
+
+      # If every page failed, the step above exits with an error, nothing is committed, and the
+      # last good file stays in place. Its generatedAt date then ages, and the app treats it as stale.
+      - name: Commit closures.json
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add closures.json
+          git commit -m "Update closures $(date -u +%Y-%m-%d)"
+          git push
