@@ -6,6 +6,7 @@
  *   node scripts/fetch-closures.mjs                          # fetch from DFO, write closures.json
  *   node scripts/fetch-closures.mjs --from-dir <dir>         # parse saved a-s-<N>-eng.html files instead
  *   node scripts/fetch-closures.mjs --out <file>             # choose the output path
+ *   node scripts/fetch-closures.mjs --save-failed <dir>      # keep the HTML of pages that fail to parse
  *
  * Runs on a schedule in GitHub Actions (.github/workflows/update-closures.yml), because DFO's Pacific site
  * refuses some networks.
@@ -118,6 +119,7 @@ async function loadPage(n, fromDir) {
 async function main() {
   const fromDir = arg('--from-dir');
   const out = arg('--out') ?? join(ROOT, 'closures.json');
+  const saveFailed = arg('--save-failed');
 
   /** Keyed by area number as subareas name it, so offshore 123-x rows land under "123". */
   const areas = {};
@@ -145,6 +147,10 @@ async function main() {
     } catch (err) {
       errors[n] = `page layout not recognized: ${err.message}`;
       console.error(`Area ${n}: ${errors[n]}`);
+      if (saveFailed) {
+        await mkdir(saveFailed, { recursive: true });
+        await writeFile(join(saveFailed, `a-s-${n}-eng.html`), html);
+      }
     }
   }
 

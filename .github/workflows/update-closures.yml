@@ -25,7 +25,18 @@ jobs:
 
       # The runner's preinstalled Node has fetch built in; the script has no dependencies.
       - name: Fetch and parse DFO closure pages
-        run: node scripts/fetch-closures.mjs --out closures.json
+        run: node scripts/fetch-closures.mjs --out closures.json --save-failed failed-pages
+
+      # Raw HTML of any page the parser didn't recognize, to fix the parser against. Kept 14 days.
+      - name: Save pages that failed to parse
+        if: always()
+        # Pinned to an exact commit (v7.0.2).
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: failed-pages
+          path: failed-pages/
+          if-no-files-found: ignore
+          retention-days: 14
 
       # If every page failed, the step above exits with an error, nothing is committed, and the
       # last good file stays in place. Its generatedAt date then ages, and the app treats it as stale.
