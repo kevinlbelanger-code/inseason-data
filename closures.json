@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:30:42.286Z",
+  "generatedAt": "2026-12-14T16:35:34.649Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
     "12": {
@@ -3660,6 +3660,40 @@
         }
       ]
     },
+    "21": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-21-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "21",
+          "biotoxin": [
+            {
+              "id": "21",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "22": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-21-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "22",
+          "biotoxin": [
+            {
+              "id": "22",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
     "23": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-23-eng.html",
       "lastUpdated": "2026-11-02",
@@ -5633,8 +5667,5 @@
       ]
     }
   },
-  "errors": {
-    "21": "page layout not recognized: unexpected subarea \"21\"",
-    "22": "page layout not recognized: status heading not found"
-  }
+  "errors": {}
 }
