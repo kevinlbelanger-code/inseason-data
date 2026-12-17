@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:19:58.318Z",
+  "generatedAt": "2026-12-17T14:56:58.499Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
     "12": {
@@ -2949,7 +2949,7 @@
     },
     "18": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-18-eng.html",
-      "lastUpdated": "2026-11-25",
+      "lastUpdated": "2026-12-16",
       "subareas": [
         {
           "id": "18-1",
@@ -3206,8 +3206,10 @@
           "biotoxin": [
             {
               "id": "18-10",
-              "closedAll": true,
-              "openSpecies": []
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Butter"
+              ]
             }
           ],
           "sanitary": [
