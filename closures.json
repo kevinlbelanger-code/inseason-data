@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:56:58.499Z",
+  "generatedAt": "2026-12-18T14:55:56.219Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
     "12": {
@@ -1312,7 +1312,7 @@
     },
     "14": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-14-eng.html",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-17",
       "subareas": [
         {
           "id": "14-1",
@@ -1483,10 +1483,6 @@
           ],
           "sanitary": [
             {
-              "id": "14.22C",
-              "name": "Baynes Sound Management Plan Closure Between May 1 to Dec 31 - this area is closed when rainfall in the area has exceeded 40 mm over a 24 hr period"
-            },
-            {
               "id": "14.36",
               "name": "Mud Bay, Baynes Sound"
             },
@@ -1499,8 +1495,8 @@
               "name": "A portion of Fanny Bay, Baynes Sound"
             },
             {
-              "id": null,
-              "name": "Deep Bay, BC-014-BS-A-007"
+              "id": "14.12",
+              "name": "Mud Bay, Baynes Sound"
             },
             {
               "id": "14.22A",
@@ -1513,10 +1509,6 @@
             {
               "id": "14.2",
               "name": "Deep Bay, Baynes Sound"
-            },
-            {
-              "id": "14.12",
-              "name": "Mud Bay, Baynes Sound"
             },
             {
               "id": "14.33",
@@ -2406,7 +2398,7 @@
     },
     "17": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-17-eng.html",
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-17",
       "subareas": [
         {
           "id": "17-1",
@@ -2600,10 +2592,6 @@
             }
           ],
           "sanitary": [
-            {
-              "id": null,
-              "name": "Conditionally Restricted Areas within Sanitary Closure 17.1, Ladysmith Conditional Management Plan"
-            },
             {
               "id": "17.1",
               "name": "Ladysmith Harbour"
