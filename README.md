@@ -1,6 +1,6 @@
 # inseason-data
 
-Daily data for the InSeason app: bivalve shellfish closure status for the Fisheries and Oceans Canada (DFO) fishing areas around Vancouver Island.
+Daily data for the InSeason app: bivalve shellfish closure status for the Fisheries and Oceans Canada (DFO) fishing areas of the North Coast and Haida Gwaii, Vancouver Island and the Strait of Georgia.
 
 **This is not an official source.** It's an automated summary of DFO's pages and can be wrong, late or incomplete. Before harvesting shellfish, always check the official page for your area. Eating shellfish from a closed area can cause serious illness or death.
 
@@ -8,7 +8,7 @@ Daily data for the InSeason app: bivalve shellfish closure status for the Fisher
 
 Every morning a GitHub Actions workflow ([update-closures.yml](.github/workflows/update-closures.yml)) runs [fetch-closures.mjs](scripts/fetch-closures.mjs). The script:
 
-1. downloads DFO's closure page for each area, 12 to 29;
+1. downloads DFO's closure page for each area, 1 to 6 and 12 to 29;
 2. reads the status table on each page;
 3. writes [closures.json](closures.json) and commits it.
 

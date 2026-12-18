@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Builds closures.json: bivalve shellfish closure status for the DFO areas around Vancouver Island,
+ * Builds closures.json: bivalve shellfish closure status for the DFO areas InSeason covers,
  * read from DFO's per-area "Bivalve shellfish contamination information" pages.
  *
  *   node scripts/fetch-closures.mjs                          # fetch from DFO, write closures.json
@@ -21,10 +21,11 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PAGE_URL = (n) => `https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-${n}-eng.html`;
 /**
- * DFO pages for the areas around the Island. Some pages cover more than one area: the area 21 page
- * also covers 22 (there is no a-s-22 page), and offshore areas (1xx) appear on an inshore area's page.
+ * DFO pages for the North Coast and Haida Gwaii (1-6) and the areas around Vancouver Island and the
+ * Strait of Georgia (12-29). Some pages cover more than one area: the area 21 page also covers 22
+ * (there is no a-s-22 page), and offshore areas (1xx) appear on an inshore area's page.
  */
-const PAGES = [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29];
+const PAGES = [1, 2, 3, 4, 5, 6, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29];
 const REQUEST_GAP_MS = 2000;
 const USER_AGENT = 'InSeason/0.1 (shellfish closure summary; https://github.com/kevinlbelanger-code/inseason-data)';
 
