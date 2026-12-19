@@ -1,7 +1,2250 @@
 {
-  "generatedAt": "2026-12-18T14:55:56.219Z",
+  "generatedAt": "2026-12-19T14:44:02.610Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
+    "1": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-1-eng.html",
+      "lastUpdated": "2026-12-11",
+      "subareas": [
+        {
+          "id": "1-1",
+          "biotoxin": [
+            {
+              "id": "1-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "1-2",
+          "biotoxin": [
+            {
+              "id": "1-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "1.5",
+              "name": "Langara Island"
+            }
+          ]
+        },
+        {
+          "id": "1-3",
+          "biotoxin": [
+            {
+              "id": "1-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "1-4",
+          "biotoxin": [
+            {
+              "id": "1-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "1-5",
+          "biotoxin": [
+            {
+              "id": "1-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "1-6",
+          "biotoxin": [
+            {
+              "id": "1-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "1.4",
+              "name": "Port Clements"
+            },
+            {
+              "id": "1.1",
+              "name": "Mamim Bay"
+            },
+            {
+              "id": "1.2",
+              "name": "Masset Sound"
+            },
+            {
+              "id": "1.3",
+              "name": "Dinan Bay"
+            }
+          ]
+        },
+        {
+          "id": "1-7",
+          "biotoxin": [
+            {
+              "id": "1-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "2": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-2-eng.html",
+      "lastUpdated": "2026-10-29",
+      "subareas": [
+        {
+          "id": "2-1",
+          "biotoxin": [
+            {
+              "id": "2-1",
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "2.8",
+              "name": "A portion of Kagan Bay"
+            },
+            {
+              "id": "2.6",
+              "name": "Unnamed Bay South of Christie Bay"
+            },
+            {
+              "id": "2.1",
+              "name": "Skidegate Channel"
+            },
+            {
+              "id": "2.4",
+              "name": "Long Inlet"
+            },
+            {
+              "id": "2.5",
+              "name": "Josette Point"
+            }
+          ]
+        },
+        {
+          "id": "2-2",
+          "biotoxin": [
+            {
+              "id": "2-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-3",
+          "biotoxin": [
+            {
+              "id": "2-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-4",
+          "biotoxin": [
+            {
+              "id": "2-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-5",
+          "biotoxin": [
+            {
+              "id": "2-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-6",
+          "biotoxin": [
+            {
+              "id": "2-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-7",
+          "biotoxin": [
+            {
+              "id": "2-7.B",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "2-7.A",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-8",
+          "biotoxin": [
+            {
+              "id": "2-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-9",
+          "biotoxin": [
+            {
+              "id": "2-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-10",
+          "biotoxin": [
+            {
+              "id": "2-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-11",
+          "biotoxin": [
+            {
+              "id": "2-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-12",
+          "biotoxin": [
+            {
+              "id": "2-12.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "2-12.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-13",
+          "biotoxin": [
+            {
+              "id": "2-13",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-14",
+          "biotoxin": [
+            {
+              "id": "2-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-15",
+          "biotoxin": [
+            {
+              "id": "2-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-16",
+          "biotoxin": [
+            {
+              "id": "2-16",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-17",
+          "biotoxin": [
+            {
+              "id": "2-17",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-18",
+          "biotoxin": [
+            {
+              "id": "2-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-19",
+          "biotoxin": [
+            {
+              "id": "2-19",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-31",
+          "biotoxin": [
+            {
+              "id": "2-31.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "2-31.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-32",
+          "biotoxin": [
+            {
+              "id": "2-32",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "2.2",
+              "name": "Louscoone Inlet"
+            }
+          ]
+        },
+        {
+          "id": "2-33",
+          "biotoxin": [
+            {
+              "id": "2-33",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-34",
+          "biotoxin": [
+            {
+              "id": "2-34",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-35",
+          "biotoxin": [
+            {
+              "id": "2-35",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-36",
+          "biotoxin": [
+            {
+              "id": "2-36",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-37",
+          "biotoxin": [
+            {
+              "id": "2-37",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-38",
+          "biotoxin": [
+            {
+              "id": "2-38",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-39",
+          "biotoxin": [
+            {
+              "id": "2-39",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-40",
+          "biotoxin": [
+            {
+              "id": "2-40",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "2.7",
+              "name": "Goski Bay"
+            }
+          ]
+        },
+        {
+          "id": "2-41",
+          "biotoxin": [
+            {
+              "id": "2-41",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-42",
+          "biotoxin": [
+            {
+              "id": "2-42",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-43",
+          "biotoxin": [
+            {
+              "id": "2-43",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-44",
+          "biotoxin": [
+            {
+              "id": "2-44",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-45",
+          "biotoxin": [
+            {
+              "id": "2-45",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-46",
+          "biotoxin": [
+            {
+              "id": "2-46",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-47",
+          "biotoxin": [
+            {
+              "id": "2-47",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-48",
+          "biotoxin": [
+            {
+              "id": "2-48",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-49",
+          "biotoxin": [
+            {
+              "id": "2-49",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-50",
+          "biotoxin": [
+            {
+              "id": "2-50",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-51",
+          "biotoxin": [
+            {
+              "id": "2-51",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-52",
+          "biotoxin": [
+            {
+              "id": "2-52",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-53",
+          "biotoxin": [
+            {
+              "id": "2-53",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-54",
+          "biotoxin": [
+            {
+              "id": "2-54",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-55",
+          "biotoxin": [
+            {
+              "id": "2-55",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-56",
+          "biotoxin": [
+            {
+              "id": "2-56",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-57",
+          "biotoxin": [
+            {
+              "id": "2-57",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-58",
+          "biotoxin": [
+            {
+              "id": "2-58",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-59",
+          "biotoxin": [
+            {
+              "id": "2-59",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-60",
+          "biotoxin": [
+            {
+              "id": "2-60",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-61",
+          "biotoxin": [
+            {
+              "id": "2-61",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-62",
+          "biotoxin": [
+            {
+              "id": "2-62",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-63",
+          "biotoxin": [
+            {
+              "id": "2-63",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-64",
+          "biotoxin": [
+            {
+              "id": "2-64",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-65",
+          "biotoxin": [
+            {
+              "id": "2-65",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-66",
+          "biotoxin": [
+            {
+              "id": "2-66",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-67",
+          "biotoxin": [
+            {
+              "id": "2-67",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-68",
+          "biotoxin": [
+            {
+              "id": "2-68",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-69",
+          "biotoxin": [
+            {
+              "id": "2-69",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-70",
+          "biotoxin": [
+            {
+              "id": "2-70",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-71",
+          "biotoxin": [
+            {
+              "id": "2-71",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-72",
+          "biotoxin": [
+            {
+              "id": "2-72",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-73",
+          "biotoxin": [
+            {
+              "id": "2-73",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-74",
+          "biotoxin": [
+            {
+              "id": "2-74",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-75",
+          "biotoxin": [
+            {
+              "id": "2-75",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-76",
+          "biotoxin": [
+            {
+              "id": "2-76",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-77",
+          "biotoxin": [
+            {
+              "id": "2-77",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-78",
+          "biotoxin": [
+            {
+              "id": "2-78",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-79",
+          "biotoxin": [
+            {
+              "id": "2-79",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-80",
+          "biotoxin": [
+            {
+              "id": "2-80",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-81",
+          "biotoxin": [
+            {
+              "id": "2-81",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-82",
+          "biotoxin": [
+            {
+              "id": "2-82",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-83",
+          "biotoxin": [
+            {
+              "id": "2-83",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-84",
+          "biotoxin": [
+            {
+              "id": "2-84",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-85",
+          "biotoxin": [
+            {
+              "id": "2-85",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-86",
+          "biotoxin": [
+            {
+              "id": "2-86",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-87",
+          "biotoxin": [
+            {
+              "id": "2-87",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-88",
+          "biotoxin": [
+            {
+              "id": "2-88",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-89",
+          "biotoxin": [
+            {
+              "id": "2-89",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-90",
+          "biotoxin": [
+            {
+              "id": "2-90",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-91",
+          "biotoxin": [
+            {
+              "id": "2-91",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-92",
+          "biotoxin": [
+            {
+              "id": "2-92",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-93",
+          "biotoxin": [
+            {
+              "id": "2-93",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-94",
+          "biotoxin": [
+            {
+              "id": "2-94",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-95",
+          "biotoxin": [
+            {
+              "id": "2-95",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-96",
+          "biotoxin": [
+            {
+              "id": "2-96",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-97",
+          "biotoxin": [
+            {
+              "id": "2-97",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-98",
+          "biotoxin": [
+            {
+              "id": "2-98",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-99",
+          "biotoxin": [
+            {
+              "id": "2-99",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "2-100",
+          "biotoxin": [
+            {
+              "id": "2-100",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "3": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-3-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "3-1",
+          "biotoxin": [
+            {
+              "id": "3-1.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "3-1.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-2",
+          "biotoxin": [
+            {
+              "id": "3-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-3",
+          "biotoxin": [
+            {
+              "id": "3-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-4",
+          "biotoxin": [
+            {
+              "id": "3-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "3.1",
+              "name": "Port Simpson"
+            }
+          ]
+        },
+        {
+          "id": "3-5",
+          "biotoxin": [
+            {
+              "id": "3-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-6",
+          "biotoxin": [
+            {
+              "id": "3-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-7",
+          "biotoxin": [
+            {
+              "id": "3-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-8",
+          "biotoxin": [
+            {
+              "id": "3-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-9",
+          "biotoxin": [
+            {
+              "id": "3-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-10",
+          "biotoxin": [
+            {
+              "id": "3-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-11",
+          "biotoxin": [
+            {
+              "id": "3-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-12",
+          "biotoxin": [
+            {
+              "id": "3-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "3.5",
+              "name": "Nisga'a Village of Gingolx, Kincolith"
+            }
+          ]
+        },
+        {
+          "id": "3-13",
+          "biotoxin": [
+            {
+              "id": "3-13",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-14",
+          "biotoxin": [
+            {
+              "id": "3-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "3.3",
+              "name": "Granby Bay"
+            }
+          ]
+        },
+        {
+          "id": "3-15",
+          "biotoxin": [
+            {
+              "id": "3-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-16",
+          "biotoxin": [
+            {
+              "id": "3-16",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-17",
+          "biotoxin": [
+            {
+              "id": "3-17",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "3-18",
+          "biotoxin": [
+            {
+              "id": "3-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "4": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-4-eng.html",
+      "lastUpdated": "2026-11-09",
+      "subareas": [
+        {
+          "id": "4-1",
+          "biotoxin": [
+            {
+              "id": "4-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-2",
+          "biotoxin": [
+            {
+              "id": "4-2.A",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            },
+            {
+              "id": "4-2.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-3",
+          "biotoxin": [
+            {
+              "id": "4-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-4",
+          "biotoxin": [
+            {
+              "id": "4-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-5",
+          "biotoxin": [
+            {
+              "id": "4-5.B",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "4-5.A",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-6",
+          "biotoxin": [
+            {
+              "id": "4-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-7",
+          "biotoxin": [
+            {
+              "id": "4-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-8",
+          "biotoxin": [
+            {
+              "id": "4-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-9",
+          "biotoxin": [
+            {
+              "id": "4-9.A",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            },
+            {
+              "id": "4-9.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "4.5",
+              "name": "West Digby Island, Chatham Sound"
+            },
+            {
+              "id": "4.2",
+              "name": "Hunt Inlet, Porcher Island"
+            }
+          ]
+        },
+        {
+          "id": "4-10",
+          "biotoxin": [
+            {
+              "id": "4-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "4.3",
+              "name": "Prince Rupert Harbour"
+            },
+            {
+              "id": "4.6",
+              "name": "Tuck Inlet, Prince Rupert"
+            }
+          ]
+        },
+        {
+          "id": "4-11",
+          "biotoxin": [
+            {
+              "id": "4-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "4.3",
+              "name": "Prince Rupert Harbour"
+            }
+          ]
+        },
+        {
+          "id": "4-12",
+          "biotoxin": [
+            {
+              "id": "4-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "4.3",
+              "name": "Prince Rupert Harbour"
+            },
+            {
+              "id": "4.1",
+              "name": "Humpback Bay, Porcher Island"
+            }
+          ]
+        },
+        {
+          "id": "4-13",
+          "biotoxin": [
+            {
+              "id": "4-13",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-14",
+          "biotoxin": [
+            {
+              "id": "4-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "4-15",
+          "biotoxin": [
+            {
+              "id": "4-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "5": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-5-eng.html",
+      "lastUpdated": "2026-11-24",
+      "subareas": [
+        {
+          "id": "5-1",
+          "biotoxin": [
+            {
+              "id": "5-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-2",
+          "biotoxin": [
+            {
+              "id": "5-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-3",
+          "biotoxin": [
+            {
+              "id": "5-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "5.1",
+              "name": "Kitkatla, Dolphin Island"
+            }
+          ]
+        },
+        {
+          "id": "5-4",
+          "biotoxin": [
+            {
+              "id": "5-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-5",
+          "biotoxin": [
+            {
+              "id": "5-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-6",
+          "biotoxin": [
+            {
+              "id": "5-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-7",
+          "biotoxin": [
+            {
+              "id": "5-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-8",
+          "biotoxin": [
+            {
+              "id": "5-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-9",
+          "biotoxin": [
+            {
+              "id": "5-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-10",
+          "biotoxin": [
+            {
+              "id": "5-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "5.1",
+              "name": "Kitkatla, Dolphin Island"
+            }
+          ]
+        },
+        {
+          "id": "5-11",
+          "biotoxin": [
+            {
+              "id": "5-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-12",
+          "biotoxin": [
+            {
+              "id": "5-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-13",
+          "biotoxin": [
+            {
+              "id": "5-13",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-14",
+          "biotoxin": [
+            {
+              "id": "5-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-15",
+          "biotoxin": [
+            {
+              "id": "5-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-16",
+          "biotoxin": [
+            {
+              "id": "5-16",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-17",
+          "biotoxin": [
+            {
+              "id": "5-17.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "5-17.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-18",
+          "biotoxin": [
+            {
+              "id": "5-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-19",
+          "biotoxin": [
+            {
+              "id": "5-19",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-20",
+          "biotoxin": [
+            {
+              "id": "5-20.B",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "5-20.A",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-21",
+          "biotoxin": [
+            {
+              "id": "5-21",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-22",
+          "biotoxin": [
+            {
+              "id": "5-22",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-23",
+          "biotoxin": [
+            {
+              "id": "5-23.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "5-23.B",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "5-24",
+          "biotoxin": [
+            {
+              "id": "5-24",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "5.aa",
+              "name": "Grenville Channel, Subarea 5-24"
+            }
+          ]
+        }
+      ]
+    },
+    "6": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-6-eng.html",
+      "lastUpdated": "2026-11-25",
+      "subareas": [
+        {
+          "id": "6-1",
+          "biotoxin": [
+            {
+              "id": "6-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "6.1",
+              "name": "Kitimat Arm"
+            }
+          ]
+        },
+        {
+          "id": "6-2",
+          "biotoxin": [
+            {
+              "id": "6-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "6.3",
+              "name": "Hartley Bay"
+            }
+          ]
+        },
+        {
+          "id": "6-3",
+          "biotoxin": [
+            {
+              "id": "6-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-4",
+          "biotoxin": [
+            {
+              "id": "6-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-5",
+          "biotoxin": [
+            {
+              "id": "6-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-6",
+          "biotoxin": [
+            {
+              "id": "6-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-7",
+          "biotoxin": [
+            {
+              "id": "6-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-8",
+          "biotoxin": [
+            {
+              "id": "6-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-9",
+          "biotoxin": [
+            {
+              "id": "6-9.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "6-9.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-10",
+          "biotoxin": [
+            {
+              "id": "6-10.A",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "6-10.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-11",
+          "biotoxin": [
+            {
+              "id": "6-11",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-12",
+          "biotoxin": [
+            {
+              "id": "6-12",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-13",
+          "biotoxin": [
+            {
+              "id": "6-13.B",
+              "closedAll": true,
+              "openSpecies": []
+            },
+            {
+              "id": "6-13.A",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-14",
+          "biotoxin": [
+            {
+              "id": "6-14",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-15",
+          "biotoxin": [
+            {
+              "id": "6-15",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-16",
+          "biotoxin": [
+            {
+              "id": "6-16",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-17",
+          "biotoxin": [
+            {
+              "id": "6-17",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-18",
+          "biotoxin": [
+            {
+              "id": "6-18",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-19",
+          "biotoxin": [
+            {
+              "id": "6-19",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-20",
+          "biotoxin": [
+            {
+              "id": "6-20",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-21",
+          "biotoxin": [
+            {
+              "id": "6-21",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-22",
+          "biotoxin": [
+            {
+              "id": "6-22",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-23",
+          "biotoxin": [
+            {
+              "id": "6-23",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-24",
+          "biotoxin": [
+            {
+              "id": "6-24",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-25",
+          "biotoxin": [
+            {
+              "id": "6-25",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-26",
+          "biotoxin": [
+            {
+              "id": "6-26",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-27",
+          "biotoxin": [
+            {
+              "id": "6-27",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "6-28",
+          "biotoxin": [
+            {
+              "id": "6-28",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
     "12": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-12-eng.html",
       "lastUpdated": "2026-12-10",
@@ -4465,7 +6708,7 @@
     },
     "26": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-26-eng.html",
-      "lastUpdated": "2026-11-12",
+      "lastUpdated": "2026-12-18",
       "subareas": [
         {
           "id": "26-1",
@@ -4499,13 +6742,8 @@
           "biotoxin": [
             {
               "id": "26-3",
-              "closedAll": false,
-              "openSpecies": [
-                "Clam - Littleneck",
-                "Clam - Manila",
-                "Mussels - all species combined",
-                "Oyster - Pacific"
-              ]
+              "closedAll": true,
+              "openSpecies": []
             }
           ],
           "sanitary": [
@@ -5339,6 +7577,300 @@
         }
       ]
     },
+    "101": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-1-eng.html",
+      "lastUpdated": "2026-12-11",
+      "subareas": [
+        {
+          "id": "101-1",
+          "biotoxin": [
+            {
+              "id": "101-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-2",
+          "biotoxin": [
+            {
+              "id": "101-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-3",
+          "biotoxin": [
+            {
+              "id": "101-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-4",
+          "biotoxin": [
+            {
+              "id": "101-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-5",
+          "biotoxin": [
+            {
+              "id": "101-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-6",
+          "biotoxin": [
+            {
+              "id": "101-6",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-7",
+          "biotoxin": [
+            {
+              "id": "101-7",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-8",
+          "biotoxin": [
+            {
+              "id": "101-8",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-9",
+          "biotoxin": [
+            {
+              "id": "101-9",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "101-10",
+          "biotoxin": [
+            {
+              "id": "101-10",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": [
+            {
+              "id": "101.1",
+              "name": "Rose Spit, McIntyre Bay"
+            }
+          ]
+        }
+      ]
+    },
+    "102": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-2-eng.html",
+      "lastUpdated": "2026-10-29",
+      "subareas": [
+        {
+          "id": "102-1",
+          "biotoxin": [
+            {
+              "id": "102-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "102-2",
+          "biotoxin": [
+            {
+              "id": "102-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "102-3",
+          "biotoxin": [
+            {
+              "id": "102-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "103": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-3-eng.html",
+      "lastUpdated": "2026-10-20",
+      "subareas": [
+        {
+          "id": "103",
+          "biotoxin": [
+            {
+              "id": "103",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "104": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-4-eng.html",
+      "lastUpdated": "2026-11-09",
+      "subareas": [
+        {
+          "id": "104-1",
+          "biotoxin": [
+            {
+              "id": "104-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "104-2",
+          "biotoxin": [
+            {
+              "id": "104-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "104-3",
+          "biotoxin": [
+            {
+              "id": "104-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "104-4",
+          "biotoxin": [
+            {
+              "id": "104-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "104-5",
+          "biotoxin": [
+            {
+              "id": "104-5",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "105": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-5-eng.html",
+      "lastUpdated": "2026-11-24",
+      "subareas": [
+        {
+          "id": "105-1",
+          "biotoxin": [
+            {
+              "id": "105-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "105-2",
+          "biotoxin": [
+            {
+              "id": "105-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "106": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-6-eng.html",
+      "lastUpdated": "2026-11-25",
+      "subareas": [
+        {
+          "id": "106-1",
+          "biotoxin": [
+            {
+              "id": "106-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "106-2",
+          "biotoxin": [
+            {
+              "id": "106-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
     "123": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-23-eng.html",
       "lastUpdated": "2026-12-15",
@@ -5568,7 +8100,7 @@
     },
     "126": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-26-eng.html",
-      "lastUpdated": "2026-11-12",
+      "lastUpdated": "2026-12-18",
       "subareas": [
         {
           "id": "126-1",
@@ -5658,6 +8190,73 @@
           "biotoxin": [
             {
               "id": "127-4",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "130": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-2-eng.html",
+      "lastUpdated": "2026-10-29",
+      "subareas": [
+        {
+          "id": "130-1",
+          "biotoxin": [
+            {
+              "id": "130-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "130-2",
+          "biotoxin": [
+            {
+              "id": "130-2",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "130-3",
+          "biotoxin": [
+            {
+              "id": "130-3",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        }
+      ]
+    },
+    "142": {
+      "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-2-eng.html",
+      "lastUpdated": "2026-10-29",
+      "subareas": [
+        {
+          "id": "142-1",
+          "biotoxin": [
+            {
+              "id": "142-1",
+              "closedAll": true,
+              "openSpecies": []
+            }
+          ],
+          "sanitary": []
+        },
+        {
+          "id": "142-2",
+          "biotoxin": [
+            {
+              "id": "142-2",
               "closedAll": true,
               "openSpecies": []
             }
