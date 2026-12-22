@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:01:07.112Z",
+  "generatedAt": "2026-12-22T14:59:42.388Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
     "1": {
@@ -1902,7 +1902,7 @@
     },
     "6": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-6-eng.html",
-      "lastUpdated": "2026-11-25",
+      "lastUpdated": "2026-12-21",
       "subareas": [
         {
           "id": "6-1",
@@ -2012,11 +2012,8 @@
             },
             {
               "id": "6-9.B",
-              "closedAll": false,
-              "openSpecies": [
-                "Geoduck",
-                "Clam - Horse"
-              ]
+              "closedAll": true,
+              "openSpecies": []
             }
           ],
           "sanitary": []
@@ -2031,11 +2028,8 @@
             },
             {
               "id": "6-10.B",
-              "closedAll": false,
-              "openSpecies": [
-                "Geoduck",
-                "Clam - Horse"
-              ]
+              "closedAll": true,
+              "openSpecies": []
             }
           ],
           "sanitary": []
@@ -3555,7 +3549,7 @@
     },
     "14": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-14-eng.html",
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-21",
       "subareas": [
         {
           "id": "14-1",
@@ -3742,10 +3736,6 @@
               "name": "Mud Bay, Baynes Sound"
             },
             {
-              "id": "14.22A",
-              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 30 mm over a 24 hour period"
-            },
-            {
               "id": "14.22B",
               "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 35 mm over a 24 hr period"
             },
@@ -3813,16 +3803,8 @@
           ],
           "sanitary": [
             {
-              "id": "14.22A",
-              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 30 mm over a 24 hour period"
-            },
-            {
               "id": "14.1",
               "name": "Comox Harbour"
-            },
-            {
-              "id": null,
-              "name": "Northern Baynes Sound, Subareas 14-11, 14-14 and 14-15"
             },
             {
               "id": "14.28",
@@ -3905,10 +3887,6 @@
             {
               "id": "14.1",
               "name": "Comox Harbour"
-            },
-            {
-              "id": null,
-              "name": "Northern Baynes Sound, Subareas 14-11, 14-14 and 14-15"
             }
           ]
         },
@@ -3933,14 +3911,6 @@
             }
           ],
           "sanitary": [
-            {
-              "id": "14.22A",
-              "name": "Baynes Sound Management Plan Closure - this area is closed when rainfall in the area has exceeded 30 mm over a 24 hour period"
-            },
-            {
-              "id": null,
-              "name": "Northern Baynes Sound, Subareas 14-11, 14-14 and 14-15"
-            },
             {
               "id": "14.3",
               "name": "Union Bay, Baynes Sound"
@@ -4641,7 +4611,7 @@
     },
     "17": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-17-eng.html",
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-21",
       "subareas": [
         {
           "id": "17-1",
@@ -5165,8 +5135,13 @@
           "biotoxin": [
             {
               "id": "17-21",
-              "closedAll": true,
-              "openSpecies": []
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
             }
           ],
           "sanitary": [
@@ -7845,7 +7820,7 @@
     },
     "106": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-6-eng.html",
-      "lastUpdated": "2026-11-25",
+      "lastUpdated": "2026-12-21",
       "subareas": [
         {
           "id": "106-1",
