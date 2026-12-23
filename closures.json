@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:59:42.388Z",
+  "generatedAt": "2026-12-23T15:01:55.832Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
     "1": {
@@ -1596,7 +1596,7 @@
     },
     "5": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-5-eng.html",
-      "lastUpdated": "2026-11-24",
+      "lastUpdated": "2026-12-22",
       "subareas": [
         {
           "id": "5-1",
@@ -1723,8 +1723,11 @@
           "biotoxin": [
             {
               "id": "5-11",
-              "closedAll": true,
-              "openSpecies": []
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
             }
           ],
           "sanitary": []
@@ -1745,8 +1748,11 @@
           "biotoxin": [
             {
               "id": "5-13",
-              "closedAll": true,
-              "openSpecies": []
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
             }
           ],
           "sanitary": []
@@ -1778,8 +1784,11 @@
           "biotoxin": [
             {
               "id": "5-16",
-              "closedAll": true,
-              "openSpecies": []
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
             }
           ],
           "sanitary": []
@@ -1788,12 +1797,15 @@
           "id": "5-17",
           "biotoxin": [
             {
-              "id": "5-17.A",
-              "closedAll": true,
-              "openSpecies": []
+              "id": "5-17.B",
+              "closedAll": false,
+              "openSpecies": [
+                "Geoduck",
+                "Clam - Horse"
+              ]
             },
             {
-              "id": "5-17.B",
+              "id": "5-17.A",
               "closedAll": false,
               "openSpecies": [
                 "Geoduck",
@@ -2241,7 +2253,7 @@
     },
     "12": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-12-eng.html",
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-22",
       "subareas": [
         {
           "id": "12-1",
@@ -2447,19 +2459,13 @@
           "biotoxin": [
             {
               "id": "12-16.A",
-              "closedAll": false,
-              "openSpecies": [
-                "Clam - Butter",
-                "Cockles"
-              ]
+              "closedAll": true,
+              "openSpecies": []
             },
             {
               "id": "12-16.B",
-              "closedAll": false,
-              "openSpecies": [
-                "Clam - Butter",
-                "Cockles"
-              ]
+              "closedAll": true,
+              "openSpecies": []
             }
           ],
           "sanitary": [
@@ -2490,11 +2496,8 @@
           "biotoxin": [
             {
               "id": "12-17",
-              "closedAll": false,
-              "openSpecies": [
-                "Clam - Butter",
-                "Cockles"
-              ]
+              "closedAll": true,
+              "openSpecies": []
             }
           ],
           "sanitary": []
@@ -7792,7 +7795,7 @@
     },
     "105": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-5-eng.html",
-      "lastUpdated": "2026-11-24",
+      "lastUpdated": "2026-12-22",
       "subareas": [
         {
           "id": "105-1",
