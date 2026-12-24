@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:01:55.832Z",
+  "generatedAt": "2026-12-24T14:58:56.704Z",
   "source": "Fisheries and Oceans Canada, bivalve shellfish contamination pages (www.pac.dfo-mpo.gc.ca)",
   "areas": {
     "1": {
@@ -6686,7 +6686,7 @@
     },
     "26": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-26-eng.html",
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-23",
       "subareas": [
         {
           "id": "26-1",
@@ -6720,8 +6720,13 @@
           "biotoxin": [
             {
               "id": "26-3",
-              "closedAll": true,
-              "openSpecies": []
+              "closedAll": false,
+              "openSpecies": [
+                "Clam - Littleneck",
+                "Clam - Manila",
+                "Mussels - all species combined",
+                "Oyster - Pacific"
+              ]
             }
           ],
           "sanitary": [
@@ -8078,7 +8083,7 @@
     },
     "126": {
       "pageUrl": "https://www.pac.dfo-mpo.gc.ca/fm-gp/shellfish-mollusques/contamination/a-s-26-eng.html",
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-23",
       "subareas": [
         {
           "id": "126-1",
