@@ -17,3 +17,7 @@ ul { padding-left: 22px; }
 footer { text-align: center; color: var(--muted); font-size: 14px; padding: 8px 20px 32px; }
 footer a { color: var(--muted); }
 h3 { font-size: 16px; margin: 20px 0 4px; }
+details { margin: 6px 0; }
+summary { cursor: pointer; color: var(--link); }
+details ul { margin: 6px 0 12px; }
+.credits { font-size: 14px; color: var(--muted); }
